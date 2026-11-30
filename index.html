@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Imran Shaikh — Creative Designer, Packaging Designer and Retouching Artist based in Mumbai, India.">
+  <title>Imran Shaikh — Creative Designer & Retouching Artist</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    :root{--ink:#171717;--paper:#f2efe8;--muted:#aaa69e;--orange:#ff6338;--blue:#8ca8ff;--yellow:#f4d45c;--line:rgba(23,23,23,.18);--max:1320px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.mono{font:11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:700 18px 'Space Grotesk';letter-spacing:-.06em}.brand span{color:var(--orange)}nav{display:flex;gap:30px;font-size:13px}nav a{opacity:.72}nav a:hover{opacity:1}.nav-cta{border:1px solid var(--ink);padding:10px 15px;border-radius:99px}
+    .hero{min-height:690px;padding:74px 0 56px;position:relative;overflow:hidden}.hero-top{display:flex;justify-content:space-between;align-items:center}.availability{display:flex;gap:9px;align-items:center}.dot{width:7px;height:7px;border-radius:50%;background:#5b9d68;box-shadow:0 0 0 4px #5b9d6820}
+    h1{font:600 clamp(76px,13.2vw,184px)/.79 'Space Grotesk';letter-spacing:-.105em;margin:92px 0 40px;max-width:1100px;position:relative;z-index:1}h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--ink)}h1 .accent{color:var(--orange)}
+    .hero-bottom{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;position:relative;z-index:2}.hero-intro{font-size:clamp(17px,2vw,23px);line-height:1.4;max-width:510px}.hero-intro strong{font-weight:600}.hero-meta{justify-self:end;max-width:300px;font-size:13px;line-height:1.7;color:#65615b}
+    .orbit{position:absolute;width:310px;height:310px;border:1px solid #ff633855;border-radius:50%;right:7%;top:160px;transform:translateZ(0)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ff633855;border-radius:50%;inset:25px}.orbit:after{inset:58px;background:var(--yellow);border:0;opacity:.9}.orbit-label{position:absolute;z-index:1;right:calc(7% + 87px);top:290px;font:500 12px 'DM Mono';transform:rotate(-18deg)}
+    .ticker{background:var(--orange);padding:15px 0;overflow:hidden;white-space:nowrap;font:500 12px 'DM Mono';letter-spacing:.12em;text-transform:uppercase}.ticker span{display:inline-block;padding-left:30px;animation:marquee 26s linear infinite}@keyframes marquee{to{transform:translateX(-50%)}}
+    section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:flex-start;border-top:1px solid var(--line);padding-top:18px;margin-bottom:55px}.section-head h2{font:600 clamp(42px,6vw,76px)/.95 'Space Grotesk';letter-spacing:-.075em;margin:0}.section-index{color:#77716a}
+    .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:58px 24px}.project{display:block}.project:nth-child(even){margin-top:100px}.project-art{aspect-ratio:1.28;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:30px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}.project:hover .project-art{transform:translateY(-7px)}.art-one{background:#e6c9a5}.art-two{background:#b9c4b0}.art-three{background:#171717;color:#f2efe8}.art-four{background:#e4e0d7}.art-five{background:#e9d45d}.art-six{background:#a9b8dd}.art-word{font:700 clamp(40px,7vw,92px)/.82 'Space Grotesk';letter-spacing:-.09em;text-align:center}.art-one .art-word{color:#713d2d}.art-two .art-word{color:#344a3d}.art-three .art-word{color:#f2efe8}.art-four .art-word{color:#272727}.art-five .art-word{color:#f15c35}.art-six .art-word{color:#202b4c}.art-note{position:absolute;left:18px;bottom:16px;font:10px 'DM Mono';text-transform:uppercase;letter-spacing:.12em}.project-info{display:flex;justify-content:space-between;gap:20px;padding-top:16px;border-top:1px solid var(--line);margin-top:13px}.project-info h3{font:600 22px 'Space Grotesk';letter-spacing:-.04em;margin:0 0 5px}.project-info p{font-size:12px;color:#716d66;margin:0}.project-number{font:11px 'DM Mono';color:#777}
+    .about{background:var(--ink);color:var(--paper)}.about .section-head{border-color:#ffffff35}.about-copy{display:grid;grid-template-columns:1.1fr .9fr;gap:70px}.about-statement{font:500 clamp(32px,5vw,62px)/1.08 'Space Grotesk';letter-spacing:-.065em;margin:0}.about-statement em{color:var(--orange);font-style:normal}.about-detail{font-size:15px;line-height:1.8;color:#c3beb5;max-width:490px}.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}.skills span{border:1px solid #ffffff40;border-radius:99px;padding:9px 13px;font-size:12px}
+    .numbers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff35;margin-top:75px}.number{padding:25px 20px 0 0}.number strong{display:block;font:600 50px 'Space Grotesk';letter-spacing:-.07em;color:var(--yellow)}.number span{font-size:12px;color:#c3beb5}
+    .contact{padding-bottom:70px}.contact-panel{background:var(--blue);padding:clamp(30px,6vw,78px);position:relative;overflow:hidden}.contact-panel h2{font:600 clamp(52px,10vw,130px)/.88 'Space Grotesk';letter-spacing:-.09em;margin:30px 0 50px;max-width:900px}.contact-bottom{display:flex;justify-content:space-between;align-items:end;gap:25px}.contact-link{font:500 clamp(18px,3vw,30px) 'Space Grotesk';border-bottom:2px solid var(--ink);padding-bottom:7px}.contact-note{font-size:12px;max-width:220px;line-height:1.6}
+    footer{padding:24px 0 35px;display:flex;justify-content:space-between;font:11px 'DM Mono';text-transform:uppercase;color:#77716a}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:700px){.wrap{width:min(100% - 36px,var(--max))}header{height:66px}nav{gap:14px}nav a:not(.nav-cta){display:none}.hero{min-height:630px;padding-top:45px}h1{font-size:clamp(72px,19vw,130px);margin:100px 0 40px}.orbit{width:190px;height:190px;right:3%;top:185px}.orbit-label{right:calc(3% + 45px);top:260px}.hero-bottom,.about-copy{grid-template-columns:1fr;gap:22px}.hero-meta{justify-self:start}.work-grid{grid-template-columns:1fr;gap:38px}.project:nth-child(even){margin-top:0}.project-art{aspect-ratio:1.15}section{padding:78px 0}.section-head{margin-bottom:35px}.numbers{margin-top:45px}.number strong{font-size:38px}.contact-bottom{align-items:flex-start;flex-direction:column}footer{gap:12px;flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#">IMRAN<span>®</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="nav-cta" href="#contact">Let's talk ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="top">
+      <div class="hero-top mono"><span>Independent creative practice</span><span class="availability"><i class="dot"></i> Based in Mumbai, India</span></div>
+      <div class="orbit" aria-hidden="true"></div><div class="orbit-label">Ideas into impact</div>
+      <h1>IMRAN<br><span class="outline">SHAIKH</span><span class="accent">.</span></h1>
+      <div class="hero-bottom">
+        <p class="hero-intro">I build <strong>visual experiences</strong> through packaging, brand design and image-making — bringing clarity, character and craft to every frame.</p>
+        <p class="hero-meta">Creative Designer · Packaging Designer · Retouching Artist<br>Working across physical and digital brand touchpoints.</p>
+      </div>
+    </section>
+    <div class="ticker"><span>Packaging design ✳ Brand identity ✳ E-commerce visuals ✳ Retouching ✳ Creative direction ✳ &nbsp;</span><span aria-hidden="true">Packaging design ✳ Brand identity ✳ E-commerce visuals ✳ Retouching ✳ Creative direction ✳ &nbsp;</span></div>
+    <section class="wrap" id="work">
+      <div class="section-head"><div><div class="mono section-index">01 / Selected work</div><h2>Made to<br>make a mark.</h2></div><div class="mono section-index">Portfolio projects ↘</div></div>
+      <div class="work-grid">
+        <a class="project reveal" href="https://www.behance.net/gallery/169471289/Product-Design-you-me-a-cuppa-tea" target="_blank" rel="noreferrer"><div class="project-art art-one"><div class="art-word">YOU, ME<br>& A CUPPA<br>TEA.</div><span class="art-note">Packaging / Product design</span></div><div class="project-info"><div><h3>You, Me & A Cuppa Tea</h3><p>Tea packaging · Product design</p></div><span class="project-number">01 ↗</span></div></a>
+        <a class="project reveal" href="https://www.behance.net/gallery/169458129/Brand-Guidelines-Truverify" target="_blank" rel="noreferrer"><div class="project-art art-two"><div class="art-word">TRU<br>VERIFY</div><span class="art-note">Identity / Brand guidelines</span></div><div class="project-info"><div><h3>Truverify — Brand Guidelines</h3><p>Brand identity · Guidelines</p></div><span class="project-number">02 ↗</span></div></a>
+        <a class="project reveal" href="https://www.behance.net/gallery/169457705/Brochure-Design-Crown" target="_blank" rel="noreferrer"><div class="project-art art-three"><div class="art-word">CROWN<br>— THE<br>DETAIL.</div><span class="art-note">Print / Corporate brochure</span></div><div class="project-info"><div><h3>Crown — Brochure Design</h3><p>Corporate identity · Print</p></div><span class="project-number">03 ↗</span></div></a>
+        <a class="project reveal" href="https://www.behance.net/gallery/166766431/Double-Spread-Page-Nuvosports" target="_blank" rel="noreferrer"><div class="project-art art-four"><div class="art-word">NUVO<br>SPORTS</div><span class="art-note">Editorial / Double spread</span></div><div class="project-info"><div><h3>Nuvo Sports — Editorial</h3><p>Editorial design · Double-page spread</p></div><span class="project-number">04 ↗</span></div></a>
+        <a class="project reveal" href="https://www.behance.net/gallery/169463789/Coke-Zero-Ad-Campaign" target="_blank" rel="noreferrer"><div class="project-art art-five"><div class="art-word">ZERO<br>LIMITS.</div><span class="art-note">Advertising / Campaign</span></div><div class="project-info"><div><h3>Coke Zero — Ad Campaign</h3><p>Advertising · Product compositing</p></div><span class="project-number">05 ↗</span></div></a>
+        <a class="project reveal" href="https://www.behance.net/gallery/181738001/Retouching-Fashion-Photography" target="_blank" rel="noreferrer"><div class="project-art art-six"><div class="art-word">FORM.<br>LIGHT.<br>DETAIL.</div><span class="art-note">Image-making / Retouching</span></div><div class="project-info"><div><h3>Fashion Photography Retouching</h3><p>High-end retouching · Image craft</p></div><span class="project-number">06 ↗</span></div></a>
+      </div>
+      <p class="mono" style="margin-top:42px;color:#77716a">More work: <a href="https://www.behance.net/lovableimmu" target="_blank" rel="noreferrer" style="text-decoration:underline">View all projects on Behance ↗</a></p>
+    </section>
+    <section class="about" id="about"><div class="wrap">
+      <div class="section-head"><div><div class="mono section-index">02 / A little about me</div><h2>Thoughtful<br>by design.</h2></div><div class="mono section-index">The person behind the pixels</div></div>
+      <div class="about-copy"><p class="about-statement">Design is more than how it looks. It's how it <em>connects, communicates</em> and stays remembered.</p><div><p class="about-detail">I'm a Mumbai-based Creative Designer and Retouching Artist with experience across packaging, branding and e-commerce content. At Stylsmyth Ventures, I work as a Client Lead, guiding design delivery and coordinating a three-person creative team across concurrent packaging projects.</p><p class="about-detail">From shaping a pack to refining the final product image, I care about the details that make a brand feel considered and consistent.</p><div class="skills"><span>Packaging design</span><span>Brand identity</span><span>Amazon A+ content</span><span>Product retouching</span><span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Team leadership</span></div></div></div>
+      <div class="numbers"><div class="number"><strong>03</strong><span>Creative team members led</span></div><div class="number"><strong>03</strong><span>Concurrent packaging projects handled</span></div><div class="number"><strong>01</strong><span>Employee of the Month award</span></div></div>
+    </div></section>
+    <section class="contact wrap" id="contact"><div class="contact-panel"><div class="mono">03 / Have a project in mind?</div><h2>Let's make<br>something matter.</h2><div class="contact-bottom"><a class="contact-link" href="mailto:hello@imranshaikh.com">Let's talk ↗</a><p class="contact-note">For creative roles, collaborations and projects. Mumbai, India.</p></div></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Imran Shaikh</span><span>Designed with intent · Built for the web</span><a href="#top">Back to top ↑</a></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const hero = document.querySelector('.hero');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduced && window.matchMedia('(pointer:fine)').matches){window.addEventListener('scroll',()=>{const y=window.scrollY;hero.style.setProperty('--scroll',y);const orbit=hero.querySelector('.orbit');orbit.style.transform='translate3d(0,'+(y*.16)+'px,0)';},{passive:true});}
+  </script>
+</body>
+</html>
