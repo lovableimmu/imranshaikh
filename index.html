@@ -30,7 +30,10 @@
     @keyframes heroRise{from{opacity:0;transform:translateY(38px);filter:blur(7px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
     .orbit{animation:orbitFloat 8s ease-in-out infinite;will-change:transform}.orbit:after{animation:pulse 5s ease-in-out infinite}
     @keyframes orbitFloat{0%,100%{margin-top:0}50%{margin-top:-18px}}@keyframes pulse{0%,100%{transform:scale(.92);opacity:.72}50%{transform:scale(1.08);opacity:1}}
-    .project-art{isolation:isolate;will-change:transform;transition:transform .65s cubic-bezier(.2,.75,.2,1),filter .65s}.project-art:before{content:"";position:absolute;inset:-35%;z-index:-1;background:linear-gradient(115deg,transparent 35%,#ffffff65 48%,transparent 60%);transform:translateX(-70%) rotate(8deg);transition:transform .9s cubic-bezier(.2,.7,.2,1)}.project:hover .project-art:before{transform:translateX(70%) rotate(8deg)}.project:hover .project-art{filter:saturate(1.12);transform:translateY(-9px) scale(1.012)}.art-word{transition:transform .65s cubic-bezier(.2,.7,.2,1);will-change:transform}.project:hover .art-word{transform:scale(1.06) rotate(-2deg)}
+
+    .project-art{background-position:center calc(50% + var(--parallax,0px));background-size:cover}
+    .project-art:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.14));pointer-events:none}
+\n    .project-art{isolation:isolate;will-change:transform;transition:transform .65s cubic-bezier(.2,.75,.2,1),filter .65s}.project-art:before{content:"";position:absolute;inset:-35%;z-index:-1;background:linear-gradient(115deg,transparent 35%,#ffffff65 48%,transparent 60%);transform:translateX(-70%) rotate(8deg);transition:transform .9s cubic-bezier(.2,.7,.2,1)}.project:hover .project-art:before{transform:translateX(70%) rotate(8deg)}.project:hover .project-art{filter:saturate(1.12);transform:translateY(-9px) scale(1.012)}.art-word{transition:transform .65s cubic-bezier(.2,.7,.2,1);will-change:transform}.project:hover .art-word{transform:scale(1.06) rotate(-2deg)}
     .project-info h3{transition:color .25s}.project:hover .project-info h3{color:var(--orange)}.project-number{transition:transform .3s,color .3s}.project:hover .project-number{transform:translate(4px,-3px);color:var(--orange)}
     .contact-panel:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #17171730;border-radius:50%;right:-90px;top:-150px;box-shadow:0 0 0 35px #17171708,0 0 0 70px #17171706;pointer-events:none;transition:transform 1s}.contact-panel:hover:after{transform:scale(1.15) rotate(25deg)}
     .reveal{opacity:0;transform:translateY(42px) scale(.985);filter:blur(4px);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1),filter .85s}.reveal.visible{opacity:1;transform:none;filter:blur(0)}
@@ -42,7 +45,8 @@
   </style>
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"></div>\n  <header class="wrap">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="wrap">
     <a class="brand" href="#">IMRAN<span>®</span></a>
     <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="nav-cta" href="#contact">Let's talk ↗</a></nav>
   </header>
@@ -70,7 +74,8 @@
         <a class="project reveal" href="https://www.behance.net/gallery/166975361/Book-Editorial-Design-PANACHE-2012" target="_blank" rel="noreferrer"><div class="project-art art-eight"><div class="art-word">PANACHE<br>2012</div><span class="art-note">Editorial / Book design</span></div><div class="project-info"><div><h3>PANACHE 2012 — Book Editorial</h3><p>Book design · Editorial</p></div><span class="project-number">08 ↗</span></div></a>
         <a class="project reveal" href="https://www.behance.net/gallery/166708895/Nuvo-Sports-retouching" target="_blank" rel="noreferrer"><div class="project-art art-nine"><div class="art-word">NUVO<br>SPORTS<br>RETOUCH.</div><span class="art-note">Image-making / Sports retouching</span></div><div class="project-info"><div><h3>Nuvo Sports — Retouching</h3><p>Sports imagery · Retouching</p></div><span class="project-number">09 ↗</span></div></a>
         <a class="project reveal" href="https://www.behance.net/gallery/166675917/THAR-model-retouching" target="_blank" rel="noreferrer"><div class="project-art art-ten"><div class="art-word">THAR<br>MODEL<br>STUDY.</div><span class="art-note">Image-making / Model retouching</span></div><div class="project-info"><div><h3>THAR — Model Retouching</h3><p>Model photography · Retouching</p></div><span class="project-number">10 ↗</span></div></a>
-      </div>\n      <p class="mono" style="margin-top:42px;color:#77716a">Temporary stock-image previews — original project images will replace these later; open each project to view the original work. More work: <a href="https://www.behance.net/lovableimmu" target="_blank" rel="noreferrer" style="text-decoration:underline">View all projects on Behance ↗</a></p>
+      </div>
+      <p class="mono" style="margin-top:42px;color:#77716a">Temporary stock-image previews — original project images will replace these later; open each project to view the original work. More work: <a href="https://www.behance.net/lovableimmu" target="_blank" rel="noreferrer" style="text-decoration:underline">View all projects on Behance ↗</a></p>
     </section>
     <section class="about" id="about"><div class="wrap">
       <div class="section-head"><div><div class="mono section-index">02 / A little about me</div><h2>Thoughtful<br>by design.</h2></div><div class="mono section-index">The person behind the pixels</div></div>
@@ -99,7 +104,22 @@
     document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
     const hero = document.querySelector('.hero');
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if(!reduced && window.matchMedia('(pointer:fine)').matches){window.addEventListener('scroll',()=>{const y=window.scrollY;hero.style.setProperty('--scroll',y);const orbit=hero.querySelector('.orbit');orbit.style.transform='translate3d(0,'+(y*.16)+'px,0)';},{passive:true});}
+    if(!reduced){
+      let ticking=false;
+      const parallaxScroll=()=>{
+        const y=window.scrollY;
+        const orbit=hero.querySelector('.orbit');
+        orbit.style.transform='translate3d(0,'+(y*.16)+'px,0)';
+        document.querySelectorAll('.project-art').forEach(art=>{
+          const rect=art.getBoundingClientRect();
+          const offset=(rect.top+rect.height/2-innerHeight/2)*-.055;
+          art.style.setProperty('--parallax',Math.max(-28,Math.min(28,offset))+'px');
+        });
+        ticking=false;
+      };
+      window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(parallaxScroll);ticking=true;}},{passive:true});
+      parallaxScroll();
+    }
   </script>
 </body>
 </html>
